@@ -149,7 +149,7 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
 
         try {
             SmsManager smsManager = SmsManager.getDefault();
-            smsManager.sendTextMessage("8888888888", null, "Hello from App", null, null);
+            smsManager.sendTextMessage("9712658293", null, "Hello from App", null, null);
 
             Toast.makeText(this, "SMS Sent", Toast.LENGTH_SHORT).show();
 
