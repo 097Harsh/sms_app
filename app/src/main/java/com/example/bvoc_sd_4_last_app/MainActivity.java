@@ -135,7 +135,7 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
 
     // -------- SMS SEND --------
     private void sendSMS() {
-        // ✅ Check permission BEFORE sending
+        //  Check permission BEFORE sending
         if (checkSelfPermission(android.Manifest.permission.SEND_SMS)
                 != PackageManager.PERMISSION_GRANTED) {
 
@@ -144,12 +144,12 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
                     android.Manifest.permission.SEND_SMS
             }, 1);
 
-            return; // ⛔ STOP here (VERY IMPORTANT)
+            return; //  STOP here (VERY IMPORTANT)
         }
 
         try {
             SmsManager smsManager = SmsManager.getDefault();
-            smsManager.sendTextMessage("9712658293", null, "Hello from App", null, null);
+            smsManager.sendTextMessage("8888888888", null, "Hello from App", null, null);
 
             Toast.makeText(this, "SMS Sent", Toast.LENGTH_SHORT).show();
 
